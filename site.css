@@ -42,6 +42,7 @@ a{color:inherit;text-decoration:none}
 .btn{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;min-height:56px;min-width:200px;padding:8px 26px;border-radius:980px;background:var(--ink);color:#fff;font-size:17px;font-weight:500;line-height:1.2;transition:background .2s}
 .btn small{font-size:12px;font-weight:400;color:#d2d2d7;margin-top:2px}
 .btn:hover{background:#000}
+a.btn{text-decoration:none}
 .btn.light{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
 .btn.light small{color:var(--ink-2)}
 .btn.light:hover{background:var(--ink);color:#fff}
