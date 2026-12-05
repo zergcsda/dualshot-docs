@@ -1,74 +1,200 @@
 <!doctype html>
 <html lang="zh-Hans">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>DualShot · 双摄同录， 一次拍好。</title>
-  <meta name="description" content="同时录下眼前的场景和自己的反应，合成一段竖屏视频。">
-  <meta property="og:title" content="DualShot · 双摄同录， 一次拍好。">
-  <meta property="og:description" content="同时录下眼前的场景和自己的反应，合成一段竖屏视频。">
-  <meta property="og:image" content="https://zergcsda.github.io/dualshot-docs/app-icon.png">
-  <link rel="alternate" hreflang="en" href="https://zergcsda.github.io/dualshot-docs/index.html">
-  <link rel="alternate" hreflang="zh-Hans" href="https://zergcsda.github.io/dualshot-docs/index_zh.html">
-  <link rel="icon" href="app-icon.png">
-  <link rel="stylesheet" href="home.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DualShot · 前后双摄，一次拍下</title>
+<meta name="description" content="DualShot 同时用前后摄像头拍下一张照片或一段视频。支持 iPhone 和 Android，离线可用，无需账号，没有广告，也不追踪。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="DualShot · 两个镜头，一次拍下。">
+<meta property="og:description" content="同时用前后摄像头拍下一张照片或一段视频。支持 iPhone 和 Android。">
+<meta property="og:url" content="https://zergcsda.github.io/dualshot-docs/index_zh.html">
+<meta property="og:image" content="https://zergcsda.github.io/dualshot-docs/media/promo/cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://zergcsda.github.io/dualshot-docs/index.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://zergcsda.github.io/dualshot-docs/index_zh.html">
+<link rel="icon" href="media/app-icon.png">
+<link rel="apple-touch-icon" href="media/app-icon.png">
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
-<nav class="top"><div class="wrap">
-  <a class="brand" href="index_zh.html"><img src="app-icon.png" alt="">DualShot</a>
-  <div class="links">
-    <a href="support_zh.html">支持</a>
-    <a href="privacy_zh.html">隐私</a>
-    <a class="lang" href="index.html" lang="en">English</a>
-  </div>
-</div></nav>
-<main>
-<section class="hero"><div class="wrap">
-  <div>
-    <img class="icon" src="app-icon.png" alt="" width="88" height="88">
-    <h1>双摄同录，<br><span class="accent">一次拍好。</span></h1>
-    <p class="lead">同时录下眼前的场景和自己的反应，合成一段竖屏视频。</p>
-    <div class="actions"><a class="btn primary" href="#how">使用方法</a><a class="btn ghost" href="#gallery">应用画面</a></div>
-    <p class="avail">适用于支持多摄像头拍摄的 iPhone，需 iOS 17 或更高版本。</p>
-  </div>
-  <div class="shots">
-    <img src="media/screen-1.jpg" alt="画中画" decoding="async">
-    <img src="media/screen-2.jpg" alt="分屏" decoding="async">
-  </div>
-</div></section>
-<div class="wrap">
-<section class="block" id="how">
-  <h2>使用方法</h2>
-  <div class="steps">
-    <article class="step"><h3>选布局</h3><p>使用画中画或上下分屏。</p></article>
-    <article class="step"><h3>调画面</h3><p>交换主副摄像头，或把小窗移到任意一角。</p></article>
-    <article class="step"><h3>录制与分享</h3><p>预览成片，再存入照片或直接分享。</p></article>
-  </div>
-</section>
-<section class="block">
-  <h2>主要功能</h2>
-  <div class="grid">
-    <article class="feat"><h3>实时预览</h3><p>录制时即可看到画面构图。</p></article>
-    <article class="feat"><h3>竖屏视频</h3><p>兼容机型支持 1080 × 1920、30 帧，其他机型可回退到 720p。</p></article>
-    <article class="feat"><h3>本地保存</h3><p>无需账号，无广告、追踪或上传。</p></article>
-  </div>
-</section>
-<section class="block" id="gallery">
-  <h2>应用画面</h2>
-  <div class="gallery">
-    <figure><img src="media/screen-1.jpg" alt="" loading="lazy" decoding="async"><figcaption>画中画</figcaption></figure>
-    <figure><img src="media/screen-2.jpg" alt="" loading="lazy" decoding="async"><figcaption>分屏</figcaption></figure>
-    <figure><img src="media/screen-3.jpg" alt="" loading="lazy" decoding="async"><figcaption>回看视频</figcaption></figure>
-  </div>
-</section>
 
-</div>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index_zh.html"><img src="media/app-icon.png" alt="">DualShot</a>
+    <nav class="nav-links" aria-label="主导航">
+      <a href="support_zh.html" class="hide-s">支持</a>
+      <a href="privacy_zh.html" class="hide-s">隐私</a>
+      <a href="index.html" lang="en" hreflang="en">English</a>
+      <a href="#download" class="nav-cta">下载</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <h1>两个镜头，<br>一次拍下。</h1>
+      <p class="lede">DualShot 在同一瞬间调用前后摄像头，把两路画面合成一张照片或一段视频。</p>
+      <div class="btns">
+        <span class="btn">App Store<small>即将上线</small></span>
+        <span class="btn light">Google Play<small>即将上线</small></span>
+      </div>
+    </div>
+    <div class="phone"><img src="media/pip.jpg" alt="DualShot 画中画拍摄界面：船头前方的湖景，角落小窗里是山路上的徒步者"></div>
+  </section>
+
+  <section class="night">
+    <div class="wrap">
+      <h2>眼前的风景，和看着它的你。</h2>
+      <p class="lede">后摄留住风景，前摄留住你的反应。两路画面在同一瞬间拍下，事后不用再对齐。</p>
+      <div class="pair">
+        <figure>
+          <div class="shot"><img src="media/lake.jpg" alt="碧绿山湖上的木船船头"></div>
+          <figcaption><b>后摄像头。</b>拍下地方。</figcaption>
+        </figure>
+        <figure class="portrait">
+          <div class="shot"><img src="media/portrait.jpg" alt="深色背景前的长发女性肖像"></div>
+          <figcaption><b>前摄像头。</b>拍下人。</figcaption>
+        </figure>
+      </div>
+      <p class="closing">一个文件。<span>不用拼接，也不用第二个 App。</span></p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>想怎么构图都行。</h2>
+        <p>拍之前选好布局，两次拍摄之间随时切换。</p>
+      </div>
+
+      <div class="bento">
+        <article class="tile compose">
+          <div class="tile-text">
+            <h3>画中画。</h3>
+            <p>小窗叠在主画面上，拖到哪个角都行，不挡住要拍的东西。</p>
+          </div>
+          <div class="phone"><img src="media/pip.jpg" alt="可移动小窗的画中画布局"></div>
+        </article>
+        <article class="tile compose dark">
+          <div class="tile-text">
+            <h3>分屏。</h3>
+            <p>两个镜头平分画面，可以上下排，也可以左右排。</p>
+          </div>
+          <div class="phone"><img src="media/split.jpg" alt="分屏布局：上方湖景，下方徒步者"></div>
+        </article>
+      </div>
+
+      <div class="bento second">
+        <article class="tile formats">
+          <div class="tile-text">
+            <h3>照片或视频，竖幅或横幅。</h3>
+            <p>拍照片也能录视频。竖着拍发动态，横着拍什么都合适。</p>
+          </div>
+          <div class="orient">
+            <div class="frame v"><img src="media/valley.jpg" alt="竖幅画面：雾气中山谷里的鹿"></div>
+            <div class="frame h"><img src="media/hikers.jpg" alt="横幅画面：山路上的两位徒步者"></div>
+          </div>
+        </article>
+        <article class="tile skin">
+          <div class="tile-text">
+            <h3>自然磨皮。</h3>
+            <p>想要的话，给脸部轻轻修饰一下。全部在手机上处理。</p>
+          </div>
+          <div class="skin-img"><img src="media/portrait.jpg" alt="肤色自然的近景人像"></div>
+        </article>
+      </div>
+
+      <article class="tile library">
+        <div class="tile-text">
+          <h3>每一条作品，点一下就能找到。</h3>
+          <p>作品库里存着你用 DualShot 拍下的全部内容。回看之后，可以存进相册，也可以分享出去。</p>
+          <div class="actions"><span>存储</span><span>分享</span><span>删除</span></div>
+        </div>
+        <div class="phone"><img src="media/review.jpg" alt="回看界面，带有存储、分享和删除按钮"></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="pro">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>DualShot Pro。</h2>
+        <p>想对画面风格、布局和声音有更多掌控时，它就在那里。</p>
+      </div>
+
+      <div class="bento">
+        <article class="tile compose">
+          <div class="tile-text">
+            <h3>人像美颜。</h3>
+            <p>磨皮、提亮、瘦脸等调整，前后镜头可以分别设置。</p>
+          </div>
+          <div class="phone"><img src="media/pro-retouch.jpg" alt="美颜面板，带有色温滑块和快捷调整"></div>
+        </article>
+        <article class="tile compose dark">
+          <div class="tile-text">
+            <h3>12 种色彩风格。</h3>
+            <p>给画面定下基调，再让两个镜头色调一致，看起来像同一个镜头拍的。</p>
+          </div>
+          <div class="phone"><img src="media/pro-looks.jpg" alt="色彩风格面板，已打开前后统一色调开关"></div>
+        </article>
+      </div>
+
+      <article class="tile library pro-all">
+        <div class="tile-text">
+          <h3>Pro 包含的全部功能。</h3>
+          <ul class="pro-list">
+            <li>前后镜头原片分别保存</li>
+            <li>人像美颜</li>
+            <li>12 种色彩风格，前后统一色调</li>
+            <li>更多布局和边框</li>
+            <li>录制中切换布局</li>
+            <li>提词器</li>
+            <li>外接麦克风</li>
+            <li>更高码率和 HEVC 编码</li>
+            <li>长时间连续录制</li>
+            <li>4K 和 60 帧（限支持的机型）</li>
+          </ul>
+        </div>
+        <div class="phone"><img src="media/pro-layout.jpg" alt="布局与边框面板，小窗设为大号圆形"></div>
+      </article>
+
+      <p class="pro-note">一次购买，永久拥有。<span>现在能用的功能，以后也一直免费。</span></p>
+    </div>
+  </section>
+
+  <section class="privacy">
+    <div class="wrap">
+      <h2>不用账号，没有广告，不做追踪。<br><span>什么都不会离开你的手机。</span></h2>
+      <p>拍摄、编辑和保存都可以离线完成。购买由 App Store 或 Google Play 处理。支持 18 种语言。查看<a href="privacy_zh.html">隐私政策</a>。</p>
+    </div>
+  </section>
+
+  <section class="download" id="download">
+    <div class="wrap">
+      <img class="icon" src="media/app-icon.png" alt="DualShot 应用图标">
+      <h2>下载 DualShot。</h2>
+      <p class="lede">支持 iPhone 和 Android。免费使用，不用账号，没有广告。</p>
+      <div class="btns">
+        <span class="btn">App Store<small>即将上线</small></span>
+        <span class="btn light">Google Play<small>即将上线</small></span>
+      </div>
+      <p class="req">需要 iOS 17 或更高版本，或 Android 11 或更高版本，并且手机能同时使用前后摄像头。</p>
+    </div>
+  </section>
 </main>
-<footer><div class="wrap">
-  <a href="support_zh.html">支持</a>
-  <a href="privacy_zh.html">隐私</a>
-  <a href="mailto:support@keepsub.com">support@keepsub.com</a>
-  <span class="sp">© 2026 DualShot</span>
-</div></footer>
+
+<footer>
+  <div class="wrap">
+    <nav aria-label="页脚">
+      <a href="support_zh.html">支持</a>
+      <a href="privacy_zh.html">隐私</a>
+      <a href="mailto:support@keepsub.com">support@keepsub.com</a>
+    </nav>
+    <span>&copy; 2026 DualShot</span>
+  </div>
+</footer>
+
 </body>
 </html>

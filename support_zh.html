@@ -1,17 +1,113 @@
-<!DOCTYPE html>
-<html lang="zh-Hans"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>支持 — DualShot</title><link rel="stylesheet" href="style.css"><link rel="icon" href="app-icon.png"><link rel="stylesheet" href="documents.css?v=1">
-</head><body class="product-document">
-<nav><div class="wrap"><a class="brand" href="index_zh.html"><img src="app-icon.png" alt="">DualShot</a>
-<div class="links"><a href="support_zh.html">支持</a><a href="privacy_zh.html">隐私</a><a href="support.html">English</a></div></div></nav>
-<main><div class="wrap"><div class="document-hero"><img src="app-icon.png" alt="" width="48" height="48"><h1>支持</h1><p class="lead">遇到问题或有建议？发邮件给我们，开发者会尽快回复。</p></div>
-<div class="card"><p><a href="mailto:support@keepsub.com?subject=DualShot%20support">support@keepsub.com</a></p>
-<p class="muted">请附上 iPhone 机型、iOS 版本、App 版本和具体情况。</p></div>
-<h2>常见问题</h2>
-<div class="card"><p><strong>提示我的 iPhone 不支持？</strong><br>前后摄同时录制需要支持多摄像头采集的 iPhone：iPhone XS、iPhone XR 及更新机型。</p></div>
-<div class="card"><p><strong>录制自己停止了？</strong><br>来电、离开 App、存储空间不足或设备过热时，DualShot 会安全停止录制，已录下的内容会保留。让 iPhone 降温后再试。</p></div>
-<div class="card"><p><strong>为什么视频是 720p？</strong><br>部分机型无法以 1080p 同时运行两颗摄像头，DualShot 会改用 720 × 1280 / 30 fps，保证录制流畅。</p></div>
-<div class="card"><p><strong>视频保存在哪里？</strong><br>完成的视频保存在 App 内，直到你删除。点“保存”可存入系统相册。如果之前拒绝了相册权限，可在 设置 › 隐私与安全性 › 照片 › DualShot 中开启。</p></div>
-<div class="card"><p><strong>能无声录制吗？</strong><br>可以，录制前在 App 内关闭麦克风即可。</p></div>
-<div class="card"><p><strong>删除 App 会删除视频吗？</strong><br>会。未存入相册或未分享的视频会随 App 一起删除。</p></div></div></main>
-<footer><div class="wrap">DualShot · <a href="mailto:support@keepsub.com">support@keepsub.com</a></div></footer></body></html>
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>支持 · DualShot</title>
+<meta name="description" content="DualShot（iPhone 与 Android）使用帮助：支持的机型、存入相册、恢复 DualShot Pro、退款等常见问题。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="DualShot 支持">
+<meta property="og:description" content="常见问题解答，以及如何联系 DualShot 的开发者。">
+<meta property="og:url" content="https://zergcsda.github.io/dualshot-docs/support_zh.html">
+<meta property="og:image" content="https://zergcsda.github.io/dualshot-docs/media/promo/cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://zergcsda.github.io/dualshot-docs/support.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://zergcsda.github.io/dualshot-docs/support_zh.html">
+<link rel="icon" href="media/app-icon.png">
+<link rel="apple-touch-icon" href="media/app-icon.png">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index_zh.html"><img src="media/app-icon.png" alt="">DualShot</a>
+    <nav class="nav-links" aria-label="主导航">
+      <a href="support_zh.html" class="hide-s" aria-current="page">支持</a>
+      <a href="privacy_zh.html" class="hide-s">隐私</a>
+      <a href="support.html" lang="en" hreflang="en">English</a>
+      <a href="index_zh.html#download" class="nav-cta">下载</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <div class="doc-hero">
+      <img class="icon" src="media/app-icon.png" alt="">
+      <h1>支持。</h1>
+      <p>有问题、遇到故障或有想法？写信给我们，DualShot 的开发者会尽快回复。</p>
+    </div>
+
+    <div class="doc">
+      <div class="tile contact">
+        <span class="mail">support@keepsub.com</span>
+        <p>来信时请附上手机型号、iOS 或 Android 版本、DualShot 版本号，以及具体遇到的情况。</p>
+        <div class="btns"><a class="btn" href="mailto:support@keepsub.com?subject=DualShot%20support">发送邮件</a></div>
+      </div>
+
+      <h2>常见问题</h2>
+
+      <div class="qa">
+        <h3>哪些手机可以使用？</h3>
+        <p><b>iPhone：</b>iOS 17 或更高版本，并且这台 iPhone 支持前后摄像头同时拍摄。</p>
+        <p><b>Android：</b>Android 11 或更高版本，并且手机系统表明可以同时使用前后摄像头。很多手机都可以，但也有一些不行，其中包括部分新机型。这一点由手机厂商决定。</p>
+      </div>
+
+      <div class="qa">
+        <h3>为什么提示无法同时使用两个摄像头？</h3>
+        <p>这是你的手机告诉 DualShot，它不能同时运行前后摄像头。这是手机摄像头硬件或系统的限制，App 无法打开。如果你的手机平时能正常使用 DualShot，请关掉其他可能正在用相机的 App，等手机降温后再试，重启手机也会有帮助。</p>
+      </div>
+
+      <div class="qa">
+        <h3>拍好的照片和视频存在哪里？</h3>
+        <p>拍下的内容都保存在手机上 DualShot 的作品库里。想在“照片”（iPhone）或“相册”（Android）里也留一份，打开这条作品，点“存储”即可。第一次存储时 DualShot 会请求权限，只会添加新内容，不会读取你已有的照片。</p>
+        <p>如果之前拒绝了权限，可以在手机“设置”里找到 DualShot 重新允许。没有存储或分享出去的作品，会在删除 App 时一起删除。</p>
+      </div>
+
+      <div class="qa">
+        <h3>为什么视频没有声音？</h3>
+        <p>声音是可选的。如果没有允许使用麦克风，或者在 App 里关掉了声音，DualShot 会录制无声视频。需要声音的话，请在手机“设置”里允许 DualShot 使用麦克风，再回到 App 里打开声音。</p>
+      </div>
+
+      <div class="qa">
+        <h3>怎样恢复 DualShot Pro？</h3>
+        <p>打开 DualShot，进入“设置”→“DualShot Pro”，点“恢复购买”。请确认登录的是当初购买时用的同一个 Apple ID（iPhone）或 Google 账号（Android）。重装 App 或在同一平台换新手机后，也用这个方法恢复。</p>
+      </div>
+
+      <div class="qa">
+        <h3>可以退款吗？</h3>
+        <p>购买由 Apple 和 Google Play 处理，退款也由他们负责。iPhone 用户请在 <a class="inline" href="https://reportaproblem.apple.com">reportaproblem.apple.com</a> 申请；Android 用户请在 Google Play 的订单记录里找到 DualShot Pro 这笔购买申请。我们无法直接退款，但如果有功能用不了，我们很乐意帮忙。</p>
+      </div>
+
+      <div class="qa">
+        <h3>怎样删除我的数据？</h3>
+        <p>DualShot 的所有内容都只在你的手机上，我们这里没有任何关于你的数据。在 App 的作品库里删除作品，或者卸载 DualShot，就会删掉它的全部照片、视频和设置。已经存进相册或分享给其他 App 的副本会保留在原处。</p>
+      </div>
+
+      <div class="qa">
+        <h3>为什么视频里没有提词器？</h3>
+        <p>这是特意设计的。提词器只在录制时显示在你的屏幕上，方便你看词，不会出现在照片或视频里。</p>
+      </div>
+
+      <div class="qa">
+        <h3>为什么找不到 4K 或 60 帧？</h3>
+        <p>这两个选项只会出现在能以这种画质同时录制两个摄像头的手机上。手机做不到时，DualShot 会把它们隐藏，保证录制流畅。</p>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <nav aria-label="页脚">
+      <a href="support_zh.html">支持</a>
+      <a href="privacy_zh.html">隐私</a>
+      <a href="mailto:support@keepsub.com">support@keepsub.com</a>
+    </nav>
+    <span>&copy; 2026 DualShot</span>
+  </div>
+</footer>
+
+</body>
+</html>
