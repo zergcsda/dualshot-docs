@@ -1,0 +1,52 @@
+# DualShot: Front & Back 2Cam
+
+> DualShot records your front and back cameras at the same time into one finished 1080p video or dual-camera photo. Supports 9:16, 16:9, or Both simultaneously, picture-in-picture or split screen, optional natural skin smoothing, and works completely offline with no account, ads, or tracking.
+
+## Overview
+
+- **App Name**: DualShot: Front & Back 2Cam (DualShot 前后双摄录像)
+- **Category**: Photo & Video
+- **Platforms**: iOS 17+, Android 11+
+- **Pricing**: Free to download
+- **Official Website**: https://dualshot.keepsub.com/
+- **App Store**: https://apps.apple.com/app/id6838003753
+- **Support Contact**: support@keepsub.com
+- **Publisher**: KeepSub
+
+## Key Features
+
+- Simultaneous front and back camera recording at 1080p 30fps
+- Save 9:16 vertical, 16:9 horizontal, or Both from a single take
+- Dual-camera photos saved directly to Photos library
+- Picture-in-picture and split-screen layouts with one-tap camera swap
+- Optional natural skin smoothing (Off, Natural, Soft)
+- 18 languages, 100% offline, no account, no ads, no tracking
+
+## Frequently Asked Questions
+
+### Does DualShot record front and back cameras at the same time?
+Yes. DualShot captures both the front and rear cameras simultaneously on iPhone XS/XR or newer (iOS 17+) and saves a single finished video or dual-camera photo with no post-editing required.
+
+### Can DualShot save both vertical 9:16 and horizontal 16:9 video in one shot?
+Yes. Selecting the Both aspect mode records one take and saves both a 9:16 vertical file and a 16:9 horizontal file automatically.
+
+### Is DualShot free and does it work offline?
+Yes. DualShot is free to download, works completely offline, and requires no account, cloud upload, ads, or user tracking.
+
+## Official Pages
+
+- [Home (English)](https://dualshot.keepsub.com/)
+- [主页 (中文)](https://dualshot.keepsub.com/index_zh.html)
+- [Support](https://dualshot.keepsub.com/support.html)
+- [Privacy Policy](https://dualshot.keepsub.com/privacy.html)
+- [App Store](https://apps.apple.com/app/id6838003753)
+
+## More Apps & Sites by KeepSub
+
+- [DualShot](https://dualshot.keepsub.com/) — Front and back dual-camera video & photo recorder (iOS & Android)
+- [TimeCube](https://timecube.keepsub.com/) — Gamified Pomodoro focus timer, habit tracker & collectible cards (iOS, iPad, Apple Watch)
+- [Dice Math 3D](https://dicemath.keepsub.com/) — 3D tabletop dice arithmetic practice for Grades 1–9 (iOS, iPad, Apple Watch)
+- [headsup: Tilt & Guess](https://headsup.keepsub.com/) — Offline forehead word-guessing party game with 26 decks (iOS)
+- [Lumina](https://lumina.keepsub.com/) — 9 offline pixel-art arcade & puzzle games in one app (iOS & iPad)
+- [Tithe of Ash](https://titheofash.keepsub.com/) — Offline gothic pixel-art action RPG (iOS & iPad)
+- [AI 创业雷达 (FounderRadar)](https://aihot.keepsub.com/) — Curated daily AI & indie founder intelligence
