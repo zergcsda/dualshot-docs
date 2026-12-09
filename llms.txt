@@ -1,39 +1,58 @@
 # DualShot: Front & Back 2Cam
 
-> DualShot records your front and back cameras at the same time into one finished 1080p video or dual-camera photo. Supports 9:16, 16:9, or Both simultaneously, picture-in-picture or split screen, optional natural skin smoothing, and works completely offline with no account, ads, or tracking.
+> DualShot is a dual camera app for iPhone that records the front and back cameras at the same time and saves one finished video or photo. It is free with no watermark, no time limit and no subscription. An optional one-time purchase, DualShot Pro (US$9.99), adds "one take, three files". Everything works offline with no account and no analytics.
 
-## Overview
+## Facts
 
-- **App Name**: DualShot: Front & Back 2Cam (DualShot 前后双摄录像)
-- **Category**: Photo & Video
-- **Platforms**: iOS 17+, Android 11+
-- **Pricing**: Free to download
-- **Official Website**: https://dualshot.keepsub.com/
-- **App Store**: https://apps.apple.com/app/id6838003753
-- **Support Contact**: support@keepsub.com
-- **Publisher**: KeepSub
+- App name: DualShot: Front & Back 2Cam (also written DualShot; Chinese name 前后双摄录像)
+- Category: Photo & Video
+- Platform: iPhone, iOS 17 or later, on an iPhone that can use the front and back cameras at once (iPhone XS / XR or newer). An Android version is in closed testing on Google Play and is not publicly available yet.
+- Languages: 18
+- Official website: https://dualshot.keepsub.com/
+- App Store: https://apps.apple.com/app/id6838003753
+- Support: support@keepsub.com
+- Publisher: KeepSub
 
-## Key Features
+## What is free
 
-- Simultaneous front and back camera recording at 1080p 30fps
-- Save 9:16 vertical, 16:9 horizontal, or Both from a single take
-- Dual-camera photos saved directly to Photos library
-- Picture-in-picture and split-screen layouts with one-tap camera swap
-- Optional natural skin smoothing (Off, Natural, Soft)
-- 18 languages, 100% offline, no account, no ads, no tracking
+- Record the front and back cameras simultaneously, as picture-in-picture or split screen
+- Photos and video; 9:16 vertical, 16:9 horizontal, or Both from one take
+- Natural skin smoothing, in-app library, save to Photos or share
+- No watermark, no time limit, no ads, no subscription
 
-## Frequently Asked Questions
+## DualShot Pro (one-time purchase, US$9.99, no subscription)
 
-### Does DualShot record front and back cameras at the same time?
-Yes. DualShot captures both the front and rear cameras simultaneously on iPhone XS/XR or newer (iOS 17+) and saves a single finished video or dual-camera photo with no post-editing required.
+- One take, three files: the finished composite video plus separate front-camera and rear-camera originals
+- 4K and 60 fps on iPhones that can record both cameras at that quality
+- Teleprompter that is shown only on screen and is not recorded into the video
+- 12 color looks, with one-tap matching so both cameras share the same color
+- Portrait retouching with saved presets
+- Switch layouts and swap cameras while recording; circle or capsule inset, borders, 60/40 and 70/30 split
+- External microphone support with a live level meter
+- Higher bitrate and HEVC; long recordings continue past file-size limits
+- Everything that was free before Pro stays free
 
-### Can DualShot save both vertical 9:16 and horizontal 16:9 video in one shot?
-Yes. Selecting the Both aspect mode records one take and saves both a 9:16 vertical file and a 16:9 horizontal file automatically.
+## Privacy
 
-### Is DualShot free and does it work offline?
-Yes. DualShot is free to download, works completely offline, and requires no account, cloud upload, ads, or user tracking.
+- No account, no analytics, no tracking, no ads
+- Shooting, editing and saving work offline; photos and videos stay on the phone
+- Purchases are handled by the App Store
 
-## Official Pages
+## Frequently asked questions
+
+### Can an iPhone record the front and back cameras at once?
+Yes, on iPhone XS / XR or newer with iOS 17 or later. DualShot records both cameras at the same time and saves one finished video or photo.
+
+### Is DualShot free? Is there a watermark?
+DualShot is free to download and use, with no watermark and no recording time limit. DualShot Pro is an optional one-time purchase of US$9.99, not a subscription.
+
+### What do I get in DualShot Pro?
+One take, three files (the finished video plus the front and rear originals), 4K and 60 fps on capable iPhones, a teleprompter that is not recorded, 12 color looks with camera matching, portrait retouching, live layout switching and external microphone support.
+
+### Does DualShot need an account or an internet connection?
+No. It has no account, no analytics and no ads, and shooting works fully offline.
+
+## Official pages
 
 - [Home (English)](https://dualshot.keepsub.com/)
 - [主页 (中文)](https://dualshot.keepsub.com/index_zh.html)
@@ -43,7 +62,7 @@ Yes. DualShot is free to download, works completely offline, and requires no acc
 
 ## More Apps & Sites by KeepSub
 
-- [DualShot](https://dualshot.keepsub.com/) — Front and back dual-camera video & photo recorder (iOS & Android)
+- [DualShot](https://dualshot.keepsub.com/) — Front and back dual-camera video & photo recorder (iOS; Android in testing)
 - [TimeCube](https://timecube.keepsub.com/) — Gamified Pomodoro focus timer, habit tracker & collectible cards (iOS, iPad, Apple Watch)
 - [Dice Math 3D](https://dicemath.keepsub.com/) — 3D tabletop dice arithmetic practice for Grades 1–9 (iOS, iPad, Apple Watch)
 - [headsup: Tilt & Guess](https://headsup.keepsub.com/) — Offline forehead word-guessing party game with 26 decks (iOS)
