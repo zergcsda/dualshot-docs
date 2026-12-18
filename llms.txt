@@ -17,6 +17,8 @@
 
 - Record the front and back cameras simultaneously, as picture-in-picture or split screen
 - Photos and video; 9:16 vertical, 16:9 horizontal, or Both from one take
+- Single-camera mode: shoot full frame with just the front or the back camera
+- Edit existing photos and videos afterward (from Photos or DualShot takes): Portrait Beauty, natural lip color for photos, before/after compare and video preview; edits are saved as a new copy and the original is never changed
 - Natural skin smoothing, in-app library, photos saved to Photos automatically, save or share videos
 - No time limit, no ads, no account
 - Photos and videos taken with the free version carry a small DualShot watermark in the bottom-right corner
