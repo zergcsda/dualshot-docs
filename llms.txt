@@ -1,6 +1,6 @@
 # DualShot: Front & Back 2Cam
 
-> DualShot is a dual camera app for iPhone that records the front and back cameras at the same time and saves one finished video or photo. It is free with no watermark, no time limit and no subscription. An optional one-time purchase, DualShot Pro (US$9.99), adds "one take, three files". Everything works offline with no account and no analytics.
+> DualShot is a dual camera app for iPhone that records the front and back cameras at the same time and saves one finished video or photo. It is free to download, with no account and no time limit; photos and videos taken with the free version carry a small DualShot watermark in the bottom-right corner. DualShot Pro removes the watermark from new shots and adds "one take, three files". Pro is available as a yearly subscription (7-day free trial for new subscribers), a monthly subscription, or a one-time lifetime purchase. Everything works offline with no account, and the app contains no analytics.
 
 ## Facts
 
@@ -17,11 +17,13 @@
 
 - Record the front and back cameras simultaneously, as picture-in-picture or split screen
 - Photos and video; 9:16 vertical, 16:9 horizontal, or Both from one take
-- Natural skin smoothing, in-app library, save to Photos or share
-- No watermark, no time limit, no ads, no subscription
+- Natural skin smoothing, in-app library, photos saved to Photos automatically, save or share videos
+- No time limit, no ads, no account
+- Photos and videos taken with the free version carry a small DualShot watermark in the bottom-right corner
 
-## DualShot Pro (one-time purchase, US$9.99, no subscription)
+## DualShot Pro (yearly with a 7-day free trial for new subscribers, monthly, or one-time lifetime purchase)
 
+- No DualShot watermark on new photos and videos
 - One take, three files: the finished composite video plus separate front-camera and rear-camera originals
 - 4K and 60 fps on iPhones that can record both cameras at that quality
 - Teleprompter that is shown only on screen and is not recorded into the video
@@ -29,14 +31,14 @@
 - Portrait retouching with saved presets
 - Switch layouts and swap cameras while recording; circle or capsule inset, borders, 60/40 and 70/30 split
 - External microphone support with a live level meter
-- Higher bitrate and HEVC; long recordings continue past file-size limits
-- Everything that was free before Pro stays free
+- Higher quality with smaller files; long recordings continue past file-size limits
+- Subscriptions renew automatically unless canceled at least 24 hours before the end of the current period; manage or cancel them in Apple Account settings. Prices vary by region and are shown in the App Store.
 
 ## Privacy
 
-- No account, no analytics, no tracking, no ads
+- The app has no account, no analytics, no tracking and no ads (the website uses a7s web analytics)
 - Shooting, editing and saving work offline; photos and videos stay on the phone
-- Purchases are handled by the App Store
+- Subscriptions and purchases are handled by the App Store
 
 ## Frequently asked questions
 
@@ -44,13 +46,13 @@
 Yes, on iPhone XS / XR or newer with iOS 17 or later. DualShot records both cameras at the same time and saves one finished video or photo.
 
 ### Is DualShot free? Is there a watermark?
-DualShot is free to download and use, with no watermark and no recording time limit. DualShot Pro is an optional one-time purchase of US$9.99, not a subscription.
+DualShot is free to download, with no account and no recording time limit. Photos and videos taken with the free version carry a small DualShot watermark in the bottom-right corner. DualShot Pro removes it from new shots; it is available as a yearly subscription (7-day free trial for new subscribers), a monthly subscription, or a one-time lifetime purchase.
 
 ### What do I get in DualShot Pro?
-One take, three files (the finished video plus the front and rear originals), 4K and 60 fps on capable iPhones, a teleprompter that is not recorded, 12 color looks with camera matching, portrait retouching, live layout switching and external microphone support.
+No watermark on new shots, one take, three files (the finished video plus the front and rear originals), 4K and 60 fps on capable iPhones, a teleprompter that is not recorded, 12 color looks with camera matching, portrait retouching, live layout switching and external microphone support.
 
 ### Does DualShot need an account or an internet connection?
-No. It has no account, no analytics and no ads, and shooting works fully offline.
+No. The app has no account, no analytics and no ads, and shooting works fully offline.
 
 ## Official pages
 
