@@ -62,6 +62,13 @@ No. The app has no account, no usage analytics and no ads, and shooting works fu
 - [Privacy Policy](https://dualshot.keepsub.com/privacy.html)
 - [App Store](https://apps.apple.com/app/id6838003753)
 
+## Guides
+
+- [How to record front and back cameras on iPhone](https://dualshot.keepsub.com/how-to-record-front-and-back-camera-iphone.html) — Requirements, PiP or Split, video formats, saving to Photos and common questions.
+- [iPhone 前后摄像头同时录像教程](https://dualshot.keepsub.com/how-to-record-front-and-back-camera-iphone_zh.html) — 简体中文录制步骤、机型要求与常见问题。
+- [How to vlog alone on iPhone: yourself and the view](https://dualshot.keepsub.com/iphone-vlog-film-yourself-and-the-view.html) — Holding position, light, sound, framing and Portrait Beauty edits after shooting.
+- [一个人用 iPhone 拍 vlog：自己和风景](https://dualshot.keepsub.com/iphone-vlog-film-yourself-and-the-view_zh.html) — 简体中文握持、光线、收音、构图与拍摄后编辑教程。
+
 ## More Apps & Sites by KeepSub
 
 - [DualShot](https://dualshot.keepsub.com/) — Front and back dual-camera video & photo recorder (iOS; Android in testing)

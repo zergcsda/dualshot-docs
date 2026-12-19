@@ -172,6 +172,14 @@ span.btn.light:hover small{color:var(--ink-2)}
 .policy section{padding:32px 0;border-top:1px solid var(--line)}
 .policy ul{margin:10px 0 0 22px}
 .policy li{margin-top:6px}
+.doc.guide h2{margin:0 0 12px}
+.guide ol{margin:16px 0 0 22px}
+.guide figure{margin:36px 0 12px}
+.guide .phone{width:100%;max-width:300px}
+.guide figcaption{font-size:14px;color:var(--ink-2);text-align:center;max-width:600px;margin:24px auto 0}
+.guide .btns{margin-top:28px}
+.guide-links{color:var(--ink-2);margin-top:28px;line-height:1.6}
+.guide-links a{color:var(--clay);text-decoration:underline;text-underline-offset:3px}
 
 /* Chinese */
 html[lang="zh-Hans"] body{font-family:-apple-system,"SF Pro Text","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC","Helvetica Neue",Arial,sans-serif;letter-spacing:0}
