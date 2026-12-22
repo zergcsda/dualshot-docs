@@ -6,10 +6,11 @@
 
 - App name: DualShot: Front & Back 2Cam (also written DualShot; Chinese name 前后双摄录像)
 - Category: Photo & Video
-- Platform: iPhone, iOS 17 or later, on an iPhone that can use the front and back cameras at once (iPhone XS / XR or newer). An Android version is in closed testing on Google Play and is not publicly available yet.
+- Platform: iPhone (iOS 17 or later, iPhone XS / XR or newer) and Android (Android 11 or later, on phones that support concurrent front and back cameras).
 - Languages: 18
 - Official website: https://dualshot.keepsub.com/
 - App Store: https://apps.apple.com/app/id6838003753
+- Google Play: https://play.google.com/store/apps/details?id=app.dualshot.recorder
 - Support: support@keepsub.com
 - Publisher: KeepSub
 
@@ -61,6 +62,7 @@ No. The app has no account, no usage analytics and no ads, and shooting works fu
 - [Support](https://dualshot.keepsub.com/support.html)
 - [Privacy Policy](https://dualshot.keepsub.com/privacy.html)
 - [App Store](https://apps.apple.com/app/id6838003753)
+- [Google Play](https://play.google.com/store/apps/details?id=app.dualshot.recorder)
 
 ## Guides
 
@@ -71,7 +73,7 @@ No. The app has no account, no usage analytics and no ads, and shooting works fu
 
 ## More Apps & Sites by KeepSub
 
-- [DualShot](https://dualshot.keepsub.com/) — Front and back dual-camera video & photo recorder (iOS; Android in testing)
+- [DualShot](https://dualshot.keepsub.com/) — Front and back dual-camera video & photo recorder (iOS & Android)
 - [TimeCube](https://timecube.keepsub.com/) — Gamified Pomodoro focus timer, habit tracker & collectible cards (iOS, iPad, Apple Watch)
 - [Dice Math 3D](https://dicemath.keepsub.com/) — 3D tabletop dice arithmetic practice for Grades 1–9 (iOS, iPad, Apple Watch)
 - [headsup: Tilt & Guess](https://headsup.keepsub.com/) — Offline forehead word-guessing party game with 26 decks (iOS)
